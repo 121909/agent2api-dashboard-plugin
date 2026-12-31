@@ -1,0 +1,6 @@
+.orca/
+node_modules/
+*.key
+.env*
+*.log
+HANDOFF.md

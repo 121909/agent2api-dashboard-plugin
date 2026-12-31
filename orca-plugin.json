@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "agent2api-dashboard",
+  "name": "agent2api 网关",
+  "version": "0.1.0",
+  "description": "从 Orca 宿主直连 agent2api，查看模型路由、在途请求与上游账号限流。",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "agent2api-dashboard",
+        "title": "agent2api 网关",
+        "icon": "bar-chart-3",
+        "entry": "src/panel.tsx",
+        "ui": "html"
+      }
+    ]
+  },
+  "capabilities": [
+    { "kind": "storage:own" },
+    { "kind": "secrets:own" }
+  ]
+}
